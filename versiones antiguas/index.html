@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivia 32 bits</title>
+  <link rel="stylesheet" href="./styles_v3.css">
+</head>
+<body>
+  <!-- Entrada oficial estable: v3 -->
+  <main class="app-shell">
+    <section id="game-shell" class="game-shell" aria-label="Juego Olivia de 32 bits">
+      <div id="game-viewport" class="game-viewport">
+        <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+        <div id="hud" class="hud is-hidden" aria-live="polite">
+          <div class="hud-group">
+            <div id="hud-stage" class="hud-pill"></div>
+            <div id="hud-objective" class="hud-pill hud-pill-wide"></div>
+          </div>
+          <div class="hud-group hud-group-right">
+            <div id="hud-hearts" class="hud-hearts"></div>
+            <div id="hud-magic" class="hud-pill hud-pill-magic"></div>
+          </div>
+        </div>
+
+        <div id="banner" class="banner is-hidden"></div>
+        <div id="overlay-root" class="overlay-root" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="no-script">Este juego necesita JavaScript activo para funcionar.</p>
+  </noscript>
+
+  <script src="./script_v3.js"></script>
+</body>
+</html>

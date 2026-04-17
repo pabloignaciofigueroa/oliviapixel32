@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivia 32 bits v7</title>
+  <link rel="stylesheet" href="./styles_v7.css">
+</head>
+<body>
+  <!-- Rama de trabajo: v7 con ajustes de gameplay sobre v6 -->
+  <main class="app-shell" data-entry-version="v7">
+    <section id="game-shell" class="game-shell" aria-label="Juego Olivia de 32 bits">
+      <div id="game-viewport" class="game-viewport" data-viewport-mode="fixed">
+        <div id="game-world" class="game-world" data-world-mode="panoramic" aria-hidden="true">
+          <div id="background-layer" class="world-layer background-layer"></div>
+          <div id="midground-layer" class="world-layer midground-layer"></div>
+          <canvas id="game-canvas" class="world-layer gameplay-layer" width="1280" height="720"></canvas>
+          <div id="object-layer" class="world-layer object-layer"></div>
+          <div id="player-layer" class="world-layer player-layer"></div>
+        </div>
+
+        <div id="hud" class="hud is-hidden" aria-live="polite">
+          <div class="hud-group">
+            <div id="hud-stage" class="hud-pill"></div>
+            <div id="hud-objective" class="hud-pill hud-pill-wide"></div>
+          </div>
+          <div class="hud-group hud-group-right">
+            <div id="hud-hearts" class="hud-hearts"></div>
+            <div id="hud-magic" class="hud-pill hud-pill-magic"></div>
+          </div>
+        </div>
+
+        <div id="banner" class="banner is-hidden"></div>
+        <div id="overlay-root" class="overlay-root" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="no-script">Este juego necesita JavaScript activo para funcionar.</p>
+  </noscript>
+
+  <script src="./script_v7.js"></script>
+</body>
+</html>

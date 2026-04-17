@@ -1,0 +1,40 @@
+ahora con la misma temática, la idea es crear un fondol fixel art 32 bit de 
+
+Etapa 1 — Bosque Mágico de Olivia
+
+Paleta: verdes cálidos, dorados, rosados, cielo celeste
+Elementos: flores, estrellas, troncos, casitas, banderines, mariposas
+Sensación: bienvenida, alegría, descubrimiento
+
+--game-width: 1280px; 
+--game-height: 720px;
+
+
+
+
+
+ahora con la misma temática, la idea es crear un fondol fixel art 32 bit de 
+
+Etapa 2 — Cumbres de Cristal
+
+Paleta: celestes, blancos, lilas, rosado frío
+Elementos: nieve, hielo, puentes, viento suave, cuevas brillantes
+Sensación: desafío, aventura, precisión
+
+--game-width: 1280px; 
+--game-height: 720px;
+
+
+
+
+
+ahora con la misma temática, la idea es crear un fondol fixel art 32 bit de 
+
+Etapa 3 — Reino de las Nubes
+
+Paleta: azul profundo, morado suave, dorado, blanco
+Elementos: nubes sólidas, lunas, puertas mágicas, estrellas flotantes, arcoíris
+Sensación: final épico, mágico, inolvidable
+
+--game-width: 1280px; 
+--game-height: 720px;
